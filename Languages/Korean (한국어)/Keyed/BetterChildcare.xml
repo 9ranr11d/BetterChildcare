@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <BC_PlayThreshold>아기 놀이가 이 값 아래면 놀아 주기: {0}</BC_PlayThreshold>
+  <BC_PlayThresholdTip>육아 담당은 깨어 있는 아기의 놀이 욕구가 이 값 아래로 떨어지면 놀아 주기 시작합니다. 바닐라는 15%. 한 번 놀아 주면 아기가 충분히 즐거울 때까지 계속합니다.</BC_PlayThresholdTip>
+</LanguageData>

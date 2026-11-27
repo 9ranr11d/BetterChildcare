@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <BC_PlayThreshold>Play with babies when their play need is below: {0}</BC_PlayThreshold>
+  <BC_PlayThresholdTip>Childcare workers start playing with an awake baby once its play need drops below this. Vanilla: 15%. Play sessions still last until the baby is fully entertained.</BC_PlayThresholdTip>
+</LanguageData>

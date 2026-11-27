@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>Better Childcare</name>
+  <author>9ranr11d</author>
+  <packageId>9ranr11d.BetterChildcare</packageId>
+  <supportedVersions>
+    <li>1.6</li>
+  </supportedVersions>
+  <modDependencies>
+    <li>
+      <packageId>brrainz.harmony</packageId>
+      <displayName>Harmony</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+    </li>
+    <li>
+      <packageId>Ludeon.RimWorld.Biotech</packageId>
+      <displayName>Biotech</displayName>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>brrainz.harmony</li>
+    <li>Ludeon.RimWorld.Biotech</li>
+  </loadAfter>
+  <description>It takes a village to raise a child.
+
+In vanilla, colonists with Childcare only play with a baby once its play need has dropped to 15% - by then the baby already has the "really wants to play" mood penalty, and unhappy babies give every adult the "sad youngsters" thought.
+
+This mod lets Childcare workers start playing earlier. The threshold is set in the mod settings (default 70%, range 15-95%; 15% = vanilla). As before, sleeping babies are left alone and a play session lasts until the baby is fully entertained.
+
+Safe to add or remove mid-game.</description>
+</ModMetaData>
