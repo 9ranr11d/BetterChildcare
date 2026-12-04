@@ -23,7 +23,7 @@ namespace BetterChildcare
         public BetterChildcareMod(ModContentPack content) : base(content)
         {
             Settings = GetSettings<BCSettings>();
-            new Harmony("9ranr11d.BetterChildcare").PatchAll();
+            new Harmony("9ranr11d.BetterChildcare").PatchAll(System.Reflection.Assembly.GetExecutingAssembly());
         }
 
         public override string SettingsCategory() => "Better Childcare";
